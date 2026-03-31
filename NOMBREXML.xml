@@ -1,0 +1,12 @@
+<?xml version ="1.0" encoding="UTF-8" ?>
+
+    <colores>
+        <color>
+            <nombre>Negro</nombre>
+            <codigoHexadecimal>000000</codigoHexadecimal>
+        </color>
+        <color>
+            <nombre>blanco</nombre>
+            <codigoHexadecimal>FFFFFF</codigoHexadecimal>
+        </color>
+    </colores>
